@@ -1,0 +1,7 @@
+{
+  "name": "Vault - Protected by Cerberus",
+  "description": "A high-security storage management dashboard featuring the Cerberus isolation protocol. Manage encrypted USB storage, secure files with passkey numeric protection, and monitor hardware isolation through a futuristic, dark-themed interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
